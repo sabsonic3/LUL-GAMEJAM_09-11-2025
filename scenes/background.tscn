@@ -1,0 +1,27 @@
+[gd_scene load_steps=5 format=3 uid="uid://cq6t6ssem6n8d"]
+
+[ext_resource type="Texture2D" uid="uid://0euirwfnn7as" path="res://drain-water.png" id="1_bkp1e"]
+[ext_resource type="PackedScene" uid="uid://c7ii4efws8wlb" path="res://scenes/minotaur.tscn" id="2_jougr"]
+[ext_resource type="PackedScene" uid="uid://tw1xyyyb3lu0" path="res://scenes/medusa.tscn" id="3_cbsqf"]
+[ext_resource type="PackedScene" uid="uid://bstgstrptehr0" path="res://scenes/player.tscn" id="3_jougr"]
+
+[node name="Background" type="Node2D"]
+position = Vector2(9666, 22575)
+
+[node name="MAP" type="Sprite2D" parent="."]
+position = Vector2(-8871, -23413.002)
+rotation = 1.5707964
+scale = Vector2(8.043895, 12.756396)
+texture = ExtResource("1_bkp1e")
+
+[node name="Medusa" parent="." instance=ExtResource("3_cbsqf")]
+position = Vector2(-9275.001, -22474)
+scale = Vector2(2.5, 2.5)
+
+[node name="Player" parent="." instance=ExtResource("3_jougr")]
+position = Vector2(-9126, -22246)
+scale = Vector2(2.5, 2.5)
+
+[node name="Minotaur" parent="." instance=ExtResource("2_jougr")]
+position = Vector2(-8837, -22197)
+scale = Vector2(4, 4)
